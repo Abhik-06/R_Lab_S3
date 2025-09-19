@@ -1,0 +1,2 @@
+head(airquality)
+stripchart()

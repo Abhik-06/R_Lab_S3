@@ -10,7 +10,7 @@ df
 newrow <- data.frame(Name="John",RollNo=7,Mark=69)
 df<- rbind(df, newrow)
 
-# Display the ddataframe after adding a new row
+# Display the dataframe after adding a new row
 print("The dataframe, after adding one more row : ")
 print(df)
 
@@ -21,7 +21,7 @@ df <- df[-3,]
 print("The dataframe after removing antoher row : ")
 print(df)
 
-# Summary of teh dataframe
+# Summary of the dataframe
 summary_data <- summary(df)
 
 # Display summary of the dataframe 

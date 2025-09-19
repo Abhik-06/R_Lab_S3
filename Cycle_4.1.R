@@ -1,7 +1,7 @@
 primes <- function(value){
   play <- 1
   for(i in 2:value){
-    for(j in 2:i){
+    for(j in 2:(i-1)){
       if(i%%j==0){
         if(j!=2){
           play <- 0
@@ -11,7 +11,6 @@ primes <- function(value){
     }
     if(play==1){
       print(i)
-      break
     }
     play <- 1
   }
